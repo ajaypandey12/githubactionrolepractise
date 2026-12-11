@@ -12,7 +12,7 @@ permissions:
 
 env:
   AWS_REGION: us-east-1
-  ECR_REPOSITORY: YOUR_ECR_REPOSITORY_NAME
+  ECR_REPOSITORY: swiggy
 
 jobs:
   build-and-push:
@@ -26,7 +26,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v6
         with:
           role-to-assume: arn:aws:iam::331195025550:role/GitHubActions-ECR-Role
-          aws-region: ${{ env.AWS_REGION }}
+          aws-region: us-east-1
 
       - name: Login to Amazon ECR
         id: login-ecr
