@@ -1,0 +1,27 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: nginx-deployment
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: nginx
+
+  template:
+    metadata:
+      labels:
+        app: nginx
+
+    spec:
+      containers:
+        - name: nginx-container
+          image: 331195025550.dkr.ecr.us-east-1.amazonaws.com/demorepo:latest
+          imagePullPolicy: Always
+
+          ports:
+            - containerPort: 80
