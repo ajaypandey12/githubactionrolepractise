@@ -70,7 +70,7 @@ jobs:
       # 10. Create or update Kubernetes Deployment and Service
       - name: Apply Kubernetes manifests
         run: |
-          kubectl apply -f deployment.yml
+          kubectl apply -f deploy.yml
           kubectl apply -f service.yml
 
       # 11. Update Deployment with the newly pushed image
