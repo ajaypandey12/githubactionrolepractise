@@ -52,7 +52,7 @@ jobs:
         run: |
           aws eks update-kubeconfig \
             --region us-east-1 \
-            --name YOUR_CLUSTER_NAME
+            --name demo7
 
       # 8. Update Kubernetes deployment
       - name: Deploy new image
